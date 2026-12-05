@@ -1,0 +1,6 @@
+.env*
+.mcp.env
+venv/
+__pycache__/
+*.py[cod]
+.vercel/

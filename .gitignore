@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.mcp.env
+node_modules/
+.next/
+.vercel
+*.log
+venv/
+credentials.json
+token.json                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+token_*.json
